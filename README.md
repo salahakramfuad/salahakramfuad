@@ -9,6 +9,8 @@ I focus on building production-ready applications using **Next.js**, **React**, 
 - https://www.robonautsltd.com/
 - https://www.hopettc.com/
 - https://spotfinderce.com/ (Web + Native App)
+- https://banglaolympiad.org/ — Bangla Olympiad (registration, categories, notices, results)
+- https://ihsbbusinesscarnival.com/ — IHSB Business Carnival (competitions, registration, bKash)
 - https://ihsb-events.vercel.app/ (Working on it)
 
 
