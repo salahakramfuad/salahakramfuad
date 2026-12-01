@@ -6,12 +6,12 @@ I’m a **Computer Science graduate from BRAC University**, passionate about int
 I focus on building production-ready applications using **Next.js**, **React**, and structured **database systems**.
 
 **Projects I’ve Worked On:**
-- https://www.robonautsltd.com/
-- https://www.hopettc.com/
-- https://spotfinderce.com/ (Web + Native App)
-- https://banglaolympiad.org/ — Bangla Olympiad (registration, categories, notices, results)
-- https://ihsbbusinesscarnival.com/ — IHSB Business Carnival (competitions, registration, bKash)
-- https://ihsb-events.vercel.app/ (Working on it)
+- **[Robonauts Ltd](https://www.robonautsltd.com/)** — STEM & robotics education platform. Features: public site, RoboFest/event registration, admin roles, Firestore workflows, campus ambassadors, bKash payments.
+- **[Hope TTC](https://www.hopettc.com/)** — Training & testing centre site. Features: course pages, enrollment flows, campus info for IELTS, SAT, spoken English, and study abroad.
+- **[Spotfinder](https://spotfinderce.com/)** — Hourly party-room & shared-space booking for Hong Kong (web + native app). Features: search by area/date/party size, Expo app with post-payment return, Cloudflare Workers API, Antom payments.
+- **[Bangla Olympiad](https://banglaolympiad.org/)** — Inter-school Bangla language olympiad site. Features: category browsing, registration, important dates, notices, and results.
+- **[IHSB Business Carnival](https://ihsbbusinesscarnival.com/)** — Inter-school business event platform. Features: competition tracks, team registration, bKash checkout, confirmation emails.
+- **[IHSB Events](https://ihsb-events.vercel.app/)** — School event management system *(working on it)*. Features: event listing & registration, admin dashboard, QR verification, PDF/Excel export, Brevo emails.
 
 
 ---
